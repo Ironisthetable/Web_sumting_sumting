@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Belajar Box CSS</title>
+    <style>
+        /* Ini adalah bagian CSS untuk menghias kotak */
+        .kotak-profil {
+            background-color: rgb(67, 22, 14); /* Warna latar */
+            width: 500px;               /* Lebar kotak */
+            padding: 22px;              /* Jarak di dalam kotak */
+            border: 6px solid yellow;     /* Garis pinggir */
+            border-radius: 50px;        /* Membuat sudut melengkung */
+            text-align: center;         /* Teks di tengah */
+            margin: 55px auto;          /* Kotak berada di tengah halaman */
+            font-family: sans-serif;
+        }
+
+        .foto-dummy {
+            object-fit: cover;
+            background-color: purple;
+            width: 122px;
+            height: 122px;
+            margin: 0 auto 15px;
+            border-radius: 0%;         /* Membuat lingkaran */
+            line-height: 122px;         /* Agar teks di tengah lingkaran */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="kotak-profil">
+        
+        <div class="foto-dummy">
+            <img src="IEtry.jpg" alt="Foto Profil" class="foto-dummy">
+        </div> 
+        <h1>Faiz Abqari Nugroho</h1>
+        <p>Saya ingin punya mobil</p>
+        <button>Facebook</button>
+    </div>
+
+    <div class="kotak-profil">
+        
+            <img src="https://tanks-encyclopedia.com/wp-content/uploads/2017/02/Bob_Semple_Tank-1-1.jpg" alt="Foto Profil" class="kotak-profil">
+        </div> 
+
+</body>
+</html>
